@@ -1,0 +1,37 @@
+Images in the studio screenshot
+
+The first two illustrations were created locally. Photographs from Wikimedia Commons appear cropped and scaled in the player and thumbnails. The video adds motion, captions and titles.
+Scene 1: Solar panels turn sunlight into electricity
+Author: Sceneweave video generator
+License: Original procedural illustration
+License URL: Not applicable
+Source page: Generated locally with Pillow
+Original credit: See author above
+
+Scene 2: Silicon cells release electrons when hit by light
+Author: Sceneweave video generator
+License: Original procedural illustration
+License URL: Not applicable
+Source page: Generated locally with Pillow
+Original credit: See author above
+
+Scene 3: File:Kabus 000244 171294 516060 4578 (36775931686).jpg
+Author: Photo by Cody Kabus. – U.S. Department of Energy from United States
+License: Public domain
+License URL: Not applicable
+Source page: https://commons.wikimedia.org/wiki/File:Kabus_000244_171294_516060_4578_(36775931686).jpg
+Original credit: Kabus_000244_171294_516060_4578
+
+Scene 4: File:SunGen Sharon Solar 9.jpg
+Author: SayCheeeeeese
+License: CC0
+License URL: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Source page: https://commons.wikimedia.org/wiki/File:SunGen_Sharon_Solar_9.jpg
+Original credit: Own work
+
+Scene 5: File:Solar panel in the sunset.jpg
+Author: Annatsach
+License: CC BY 4.0
+License URL: https://creativecommons.org/licenses/by/4.0
+Source page: https://commons.wikimedia.org/wiki/File:Solar_panel_in_the_sunset.jpg
+Original credit: Own work

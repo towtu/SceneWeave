@@ -1,0 +1,50 @@
+{
+  "title": "The Life Cycle of a Tree",
+  "scenes": [
+    {
+      "narration": "A tiny seed falls to the forest floor, waiting for the right conditions to begin its long journey.",
+      "caption": "A seed begins its journey",
+      "keywords": [
+        "seed on forest floor",
+        "acorn close up"
+      ],
+      "visual_style": "Macro shot of a seed on soil with a gentle push-in"
+    },
+    {
+      "narration": "With water and sunlight, the seed sprouts roots and a shoot, slowly growing into a young sapling.",
+      "caption": "Sprouting and growing",
+      "keywords": [
+        "seed sprouting",
+        "young sapling"
+      ],
+      "visual_style": "Time-lapse style footage of a seedling emerging from soil"
+    },
+    {
+      "narration": "The sapling matures into a tall tree, producing leaves, flowers, and eventually new seeds to continue the cycle.",
+      "caption": "Maturity and reproduction",
+      "keywords": [
+        "mature tree",
+        "tree with seeds"
+      ],
+      "visual_style": "Wide shot of a large tree swaying in the breeze"
+    },
+    {
+      "narration": "Over many years, the tree grows old, and when it dies, it returns nutrients to the soil, helping new life.",
+      "caption": "Returning to the earth",
+      "keywords": [
+        "fallen tree log",
+        "nutrient cycle"
+      ],
+      "visual_style": "Slow pan across a fallen log in a forest"
+    },
+    {
+      "narration": "From seed to tree and back again, the life cycle continues, sustaining the forest for generations to come.",
+      "caption": "The cycle continues",
+      "keywords": [
+        "forest canopy",
+        "new seedlings"
+      ],
+      "visual_style": "Aerial view of a lush forest with young trees"
+    }
+  ]
+}

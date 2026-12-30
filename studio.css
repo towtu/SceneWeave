@@ -1,0 +1,178 @@
+/* Sceneweave uses the same ink and warm yellow as the exported captions. */
+.stApp {
+  --back: #0b111b;
+  --surface: #121c2a;
+  --field: #0d1520;
+  --line: #2b3849;
+  --subtle: #a6b6c9;
+  --ink: #f4f6f9;
+  --gold: #ffcb65;
+  color: var(--ink);
+  background: var(--back);
+}
+.stMainBlockContainer { max-width: 1352px; padding: 0 3.5rem 2.5rem; }
+header[data-testid="stHeader"] { background: transparent; }
+.studio-header, .studio-brand, .local, .render-info { display: flex; align-items: center; }
+.studio-header {
+  justify-content: space-between;
+  padding: 1.24rem 0;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 1.15rem;
+}
+.studio-brand { gap: .75rem; }
+.mark { width: 40px; height: 32px; flex: none; background: center / contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2040%2032%22%20fill=%22none%22%20aria-hidden=%22true%22%20focusable=%22false%22%3E%20%3Cpath%20d=%22M4%209C9%203%2014%203%2020%209L30%2019C33%2022%2035%2022%2037.5%2019%22%20stroke=%22%23ffcb65%22%20stroke-width=%225%22%20stroke-linecap=%22round%22/%3E%20%3Cpath%20d=%22M2.5%2013C5%2010%208%2010%2011%2013L21%2023C27%2029%2032%2029%2036%2023%22%20stroke=%22%23ffcb65%22%20stroke-width=%225%22%20stroke-linecap=%22round%22/%3E%20%3Cpath%20d=%22M5%208.5L8%2011.5M32%2020.5L35%2023.5%22%20stroke=%22%230b111b%22%20stroke-width=%221.5%22%20stroke-linecap=%22round%22/%3E%20%3C/svg%3E"); }
+.local i { width: 15px; height: 11px; border: 1.5px solid currentColor; border-radius: 2px; position: relative; }
+.local i::after { content: ""; position: absolute; top: 11px; left: 3px; width: 6px; height: 1.5px; background: currentColor; }
+.studio-brand strong { font-size: 1.55rem; letter-spacing: -.04em; line-height: 1; }
+.studio-brand span:not(.mark) { border-left: 1px solid #405063; padding-left: .85rem; font-size: 1.05rem; color: #c1ccda; }
+.local { gap: .5rem; color: var(--subtle); font-size: .9rem; }
+.st-key-composer {
+  background: var(--surface);
+  border: 1px solid #263447;
+  border-radius: 18px;
+  padding: 1.65rem 1.7rem 1.5rem;
+  gap: .4rem;
+}
+.st-key-composer h1, .render-title, .empty-screen h2 {
+  font-size: clamp(1.55rem, 2vw, 1.85rem);
+  letter-spacing: -.025em;
+  line-height: 1.16;
+  padding: 0;
+  margin: 0;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.intro { color: #b7c6d6; font-size: .98rem; margin: .45rem 0 .85rem; line-height: 1.45; }
+[data-testid="stForm"] { padding: 0; border: none; }
+[data-testid="stForm"] [data-testid="stVerticalBlock"] { gap: 1.25rem; }
+[data-testid="stWidgetLabel"] p { color: #e5ecf4; font-size: .97rem; font-weight: 600; }
+[data-testid="stTextAreaRootElement"], .react-aria-ComboBox > div:has(input[role=combobox]) {
+  background: var(--field);
+  border: 1px solid #364458;
+  border-radius: 9px;
+}
+[data-testid="stTextArea"] textarea { font-size: 1rem; line-height: 1.52; padding: .8rem .95rem; }
+[data-testid="stTextArea"] textarea::placeholder { color: #91a2b7; }
+.react-aria-ComboBox > div:has(input[role=combobox]) { min-height: 46px; font-size: 1rem; }
+[data-testid="stFormSubmitButton"] { padding-top: .45rem; }
+.st-key-composer button[kind="primaryFormSubmit"] {
+  min-height: 3rem; background: var(--gold); border: 1px solid var(--gold);
+  color: #15191e; border-radius: 10px;
+}
+.st-key-composer button[kind="primaryFormSubmit"] p { font-weight: 650; font-size: 1.04rem; }
+.st-key-composer button[kind="primaryFormSubmit"]:hover { background: #ffda8b; color: #15191e; }
+.st-key-composer button:disabled { opacity: .65; }
+.note, [data-testid="stCaptionContainer"] p {
+  color: var(--subtle); font-size: .88rem; line-height: 1.45;
+}
+.note { margin: .15rem 0 0; }
+.render-info { justify-content: space-between; gap: .8rem; line-height: 1.2; margin: .06rem 0 .5rem; }
+.render-info span:first-child { font-weight: 600; font-size: .94rem; color: var(--gold); }
+.render-info span:last-child { font-size: .9rem; color: #bcc8d7; font-variant-numeric: tabular-nums; white-space: pre; }
+.st-key-screen { gap: .72rem; }
+.st-key-screen [data-testid="stVideo"], .st-key-screen video {
+  position: relative; overflow: hidden; border-radius: 12px; background: #030609;
+  width: 100%; aspect-ratio: 16 / 9; display: block;
+}
+.st-key-screen :has(> video) { position: relative; }
+[hidden].filmstrip, [hidden].poster-action { display: none !important; }
+.poster-action {
+  position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 12px; z-index: 1;
+  color: #111b27; border: 0; display: grid; place-items: center; cursor: pointer;
+  background: #06080c center / cover no-repeat;
+  --diameter: clamp(48px, 5vw, 72px);
+}
+.poster-action::before, .poster-action::after { content: ""; grid-area: 1 / 1; }
+.poster-action::before {
+  width: var(--diameter); height: var(--diameter); border-radius: 50%;
+  background: var(--gold); box-shadow: 0 3px 25px #0005;
+}
+.poster-action::after {
+  position: relative; left: 3px; background: currentColor;
+  width: calc(var(--diameter) * .33); height: calc(var(--diameter) * .38);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.poster-action:hover::before { background: #ffe2a6; }
+.filmstrip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .55rem; }
+.filmstrip button {
+  display: block; position: relative; cursor: pointer; padding: 0; border-radius: 7px;
+  overflow: hidden; border: 0; background: var(--field); min-height: 44px; aspect-ratio: 2.15;
+}
+.filmstrip button::after {
+  position: absolute; inset: 0; content: ""; border-radius: inherit;
+  box-shadow: inset 0 0 0 1px #ffffff23;
+}
+.filmstrip button[aria-current=true]::after { box-shadow: inset 0 0 0 2px var(--gold); }
+.filmstrip img { display: block; height: 100%; width: 100%; object-fit: cover; opacity: .85; }
+.filmstrip button:hover img, .filmstrip button[aria-current=true] img { opacity: 1; }
+.filmstrip span { position: absolute; bottom: .35rem; left: .4rem; font-size: .78rem; font-variant-numeric: tabular-nums; font-weight: 600; color: white; background: #070c13d9; border-radius: 4px; padding: .03rem .32rem; }
+.st-key-exports button { background: #152334; border: 1px solid #34465b; min-height: 2.78rem; border-radius: 9px; color: var(--ink); }
+.st-key-exports button:hover { background: #1d3045; border-color: #778ca4; }
+.st-key-exports button p, [data-testid="stExpander"] summary p { font-size: .94rem; font-weight: 600; }
+[data-testid="stExpander"] details { border-radius: 9px; border-color: var(--line); }
+[data-testid="stExpander"] summary { min-height: 45px; }
+.line { display: flex; gap: 1.05rem; align-items: baseline; margin: 0; padding-top:.8rem; border-top: 1px solid var(--line); }
+.line span { color: var(--gold); font-size: .85rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.line p { color: #c1cfde; margin: .22rem 0 0; font-size: .97rem; line-height: 1.58; }
+.empty-screen { min-height: 280px; aspect-ratio: 16/9; border: 1px dashed #41516a; border-radius: 16px; display: flex; align-items: center; flex-direction: column; justify-content: center; gap: .8rem; padding: 1.5rem; text-align: center; }
+.empty-mark { background: var(--gold); width: 54px; height: 50px; clip-path: polygon(12% 0, 96% 50%, 12% 100%); }
+.empty-screen h2 { font-size: 1.3rem; }
+.empty-screen p { color: var(--subtle); max-width: 18rem; margin: 0; }
+.stApp :is(button, textarea, [role="slider"], [role="combobox"], video, summary):focus-visible {
+  outline: 2px solid var(--gold) !important; outline-offset: 3px;
+}
+@media (max-width: 1130px) {
+  .stMainBlockContainer { padding-inline: 2rem; }
+  .st-key-composer { padding: 1.2rem; }
+  .stMainBlockContainer [data-testid="stHorizontalBlock"] { gap: 1.5rem; }
+  .stMainBlockContainer .st-key-exports [data-testid="stHorizontalBlock"] { gap: .65rem; }
+}
+@media (max-width: 940px) {
+  .stMainBlockContainer { padding-inline: 1.5rem; max-width: 760px; }
+  .stMainBlockContainer [data-testid="stHorizontalBlock"]:has(.st-key-composer) { flex-wrap: wrap; }
+  .stMainBlockContainer [data-testid="stHorizontalBlock"]:has(.st-key-composer) > [data-testid="stColumn"] { width: 100%; flex: 1 1 100%; }
+}
+@media (max-width: 600px) {
+  .stMainBlockContainer { padding-inline: 1rem; }
+  .studio-header { padding-block: 1rem; margin-bottom: .15rem; }
+  .studio-brand { gap: .58rem; }
+  .mark { width: 34px; height: 28px; }
+  .studio-brand strong { font-size: 1.35rem; }
+  .studio-brand span:not(.mark) { font-size: .95rem; }
+  .local { display: none; }
+  .st-key-composer { padding: 1.1rem; border-radius: 14px; }
+  .filmstrip { gap: .28rem; }
+  .filmstrip button { aspect-ratio: 1.24; }
+  .filmstrip span { font-size: .68rem; bottom: .2rem; left: .24rem; padding-inline: .18rem; }
+  .render-info span:last-child { font-size: .8rem; }
+  .render-title { font-size: 1.4rem; }
+  .st-key-screen [data-testid="stVideo"], .st-key-screen video { border-radius: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stApp *, .stApp *::before, .stApp *::after { scroll-behavior: auto !important; transition-duration: 0s !important; animation-duration: 0s !important; }
+}
+.st-key-title { gap: 0; }
+.st-key-title .source { color: var(--subtle); font-weight: 400; }
+.st-key-title .react-aria-ComboBox > div:has(input[role=combobox]) {
+  min-height: 44px; height: 100%; color: var(--ink); background: transparent;
+  padding-left: 0; border-color: transparent;
+}
+.st-key-title:has(.chosen-video) { display: grid; grid-template-columns: minmax(0, 1fr); }
+.st-key-title:has(.chosen-video) > :has(.stSelectbox),
+.st-key-title > :has(.chosen-video) { grid-area: 2 / 1; }
+.st-key-title > :has(.chosen-video) { align-self: center; pointer-events: none; z-index: 1; }
+.st-key-title > :has(.stSelectbox), .st-key-title .stSelectbox,
+.st-key-title .react-aria-ComboBox { height: 100%; align-self: stretch; }
+.st-key-title:has(.chosen-video) [role="combobox"] { color: transparent; caret-color: transparent; height: 100%; }
+.st-key-title .chosen-video {
+  margin: 0; padding: .32rem 2.6rem .32rem 0; color: var(--ink);
+  overflow-wrap: anywhere; font-size: clamp(1.35rem, 2vw, 1.85rem);
+  font-weight: 680; line-height: 1.22; letter-spacing: -.025em;
+}
+.st-key-title:has(input:disabled) .chosen-video { opacity: .65; }
+.st-key-title .react-aria-ComboBox > div:has(input):hover { border-color: var(--line); }
+.st-key-title .react-aria-ComboBox button { color: var(--gold); }
+@media (max-width: 490px) {
+  .st-key-title .source { display:none; }
+  .st-key-title .chosen-video { font-size: 1.15rem; }
+}

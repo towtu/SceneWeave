@@ -1,0 +1,10 @@
+# Official OpenAI-compatible SDK, used exclusively with api.deepseek.com.
+openai>=2.0,<3
+# Natural online speech; no API key required.
+edge-tts>=7.2,<8
+Pillow>=12,<13
+python-dotenv>=1.1,<2
+# Also used by openai; direct use for bounded Wikimedia Commons HTTP requests.
+httpx>=0.28,<1
+# Also used by openai; direct use to validate the storyboard contract.
+pydantic>=2.11,<3

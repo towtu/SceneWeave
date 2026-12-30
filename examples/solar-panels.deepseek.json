@@ -1,0 +1,55 @@
+{
+  "title": "How Solar Panels Work: The Photovoltaic Effect",
+  "scenes": [
+    {
+      "narration": "Solar panels turn sunlight directly into electricity. This happens through the photovoltaic effect, a process that occurs inside every solar cell.",
+      "caption": "Solar panels turn sunlight into electricity",
+      "keywords": [
+        "solar panels in sunlight",
+        "photovoltaic effect close up",
+        "solar cell structure"
+      ],
+      "visual_style": "Aerial view of a large solar farm with the sun shining brightly, slow pan across the panels"
+    },
+    {
+      "narration": "Each panel is made of many solar cells, typically crafted from silicon. When sunlight strikes a cell, it knocks electrons loose, creating an electric current.",
+      "caption": "Silicon cells release electrons when hit by light",
+      "keywords": [
+        "silicon solar cell macro",
+        "electrons moving in solar cell",
+        "sunlight hitting solar panel"
+      ],
+      "visual_style": "Macro shot of a solar cell surface, then animation-style movement of electrons, with a gentle zoom"
+    },
+    {
+      "narration": "Metal contacts on the cell collect this current and send it to wires. An inverter then changes the direct current into alternating current for home use.",
+      "caption": "Inverter converts DC to AC for home use",
+      "keywords": [
+        "solar inverter installation",
+        "electrical wiring solar panel",
+        "DC to AC conversion"
+      ],
+      "visual_style": "Close-up of hands connecting wires to an inverter, then a wider shot of a home electrical panel"
+    },
+    {
+      "narration": "You can use solar electricity immediately, store it in batteries, or send excess back to the grid. This clean energy reduces reliance on fossil fuels.",
+      "caption": "Use, store, or share solar energy",
+      "keywords": [
+        "home battery storage",
+        "solar power grid connection",
+        "clean energy lifestyle"
+      ],
+      "visual_style": "A family in a sunlit home using appliances, a battery bank on the wall, and power lines outside"
+    },
+    {
+      "narration": "So solar panels offer a simple, renewable way to power our world, one ray of sunshine at a time.",
+      "caption": "Solar power: simple and renewable",
+      "keywords": [
+        "solar panels sunset",
+        "renewable energy concept",
+        "sun rays on solar panel"
+      ],
+      "visual_style": "Time-lapse of a solar panel array from sunrise to sunset, ending with a bright sun flare"
+    }
+  ]
+}

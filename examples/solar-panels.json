@@ -1,0 +1,29 @@
+{
+  "title": "How Solar Panels Work",
+  "scenes": [
+    {
+      "narration": "Solar panels turn sunlight into electricity, without burning fuel. The process starts with small solar cells, usually made from silicon, connected together inside each panel.",
+      "caption": "Sunlight becomes electricity",
+      "keywords": ["solar panels sunlight", "solar farm"],
+      "visual_style": "Wide landscape footage of solar panels in warm daylight"
+    },
+    {
+      "narration": "When sunlight hits a cell, tiny packets of light transfer energy to electrons. The cell's internal electric field guides those electrons, creating a flow of electric current.",
+      "caption": "Light sets electrons in motion",
+      "keywords": ["solar cell close up", "solar panel"],
+      "visual_style": "Close-up of photovoltaic cells with a gentle camera move"
+    },
+    {
+      "narration": "The panels produce direct current, or D C. An inverter converts it into alternating current, or A C, the kind of electricity used by most household appliances.",
+      "caption": "An inverter converts DC to AC",
+      "keywords": ["solar inverter", "electrical equipment"],
+      "visual_style": "Detail footage of clean electrical equipment"
+    },
+    {
+      "narration": "That power can run your home right away. Depending on the system, extra electricity may charge a battery or flow to the grid. Solar panels work best in strong, unobstructed sunlight.",
+      "caption": "Power your home. Store the surplus.",
+      "keywords": ["house solar panels", "renewable energy home"],
+      "visual_style": "Bright residential rooftop footage ending on a wide view"
+    }
+  ]
+}

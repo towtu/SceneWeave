@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional local browser interface; the CLI does not depend on Streamlit.
+streamlit>=1.65,<2
